@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne Plates",
+  "description": "An interactive 3D glass-paper image gallery with arc-length-preserving curl shaders and progressive 4-plate batch loading on scroll.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
